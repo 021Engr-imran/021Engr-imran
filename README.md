@@ -41,7 +41,7 @@ BS     :  Intelligent Systems and Robotics | IUB | 3.40 / 4.00 |
 
 **Working on UR5 and KUKA Robot for industrial Development**
 
-I am currently  working  on developing computer vision and DRL for Motion Planning of Industrial Robots.  The planned platform is a **UR5 robotic arm**.
+I am currently  working  on computer vision and DRL for Motion Planning of Industrial Robots.  The planned platform is a **UR5 robotic arm**.
 
 **Research interests**
 - Industrial and robotic manipulation
