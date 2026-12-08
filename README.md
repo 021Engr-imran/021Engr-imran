@@ -32,16 +32,16 @@ BS     :  Intelligent Systems and Robotics | IUB | 3.40 / 4.00 |
 |:---|:---|
 | 🎓 **Education** | Master's Student in Robotics Engineering at Xidian University |
 | 🥇 **Achievement** | Gold Medalist — BS Intelligent Systems and Robotics |
-| 🤖 **Research Direction** | Computer-Vision-Assisted, DRL-Based Peg-in-Hole Robotic Manipulation |
+| 🤖 **Research Direction** | Computer-Vision, DRL, Industrial Robot Motion Planning |
 | 🦾 **Robot Platform** | Universal Robots (UR5) |
-| 🧪 **Experimental Stage** | Simulation-Based Research |
+| 🧪 **Experimental Stage** | Simulation-Based and Real-World Hardware Experiments ||
 | 🌱 **Currently Learning** | Computer Vision, Industrial Robot and Deep Reinforcement Learning |
 
 ## 🔬 Current Research
 
 **Working on UR5 and KUKA Robot for industrial Development**
 
-I am currently current working direction focuses on developing an intelligent robotic manipulation by combining computer vision and DRL. The planned platform is a **UR5 robotic arm**.
+I am currently  working  on developing computer vision and DRL for Motion Planning of Industrial Robots.  The planned platform is a **UR5 robotic arm**.
 
 **Research interests**
 - Industrial and robotic manipulation
@@ -60,8 +60,8 @@ I am currently current working direction focuses on developing an intelligent ro
 | Computer Vision & AI | OpenCV, Image Processing, Computer Vision, Machine Learning, Deep Reinforcement Learning |
 | Robotics | Industrial Robotics, Robotic Manipulation, Robot Control |
 | Embedded Systems | Arduino, ESP32, Raspberry Pi Programming, 8051 Microcontrollers |
-| Development Tools | Git, GitHub |
-| Web | WordPress Development |
+| Development IDE | Arduino IDE, VS Code, Microsoft Visual Studio, Anaconda, Jupyter |
+| Web | WordPress Development, HTML & CSS |
 | Hardware | HDL, ESP32, Arduino, AT89C51 UC, UR5, KUKA |
 
 ## 🚀 Projects
