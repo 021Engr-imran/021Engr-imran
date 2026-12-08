@@ -17,18 +17,20 @@
 
 ## 👨‍💻 About Me
 
-I am **Engr. Imran Nazir**, a Robotics Engineer and Master's student in **Robotics Engineering** at **Xidian University, China**, under the **School of Mechano-Electronic Engineering**.
-
-I completed my Bachelor's degree in **Intelligent Systems and Robotics** from **The Islamia University of Bahawalpur, Pakistan**, graduating as a **Gold Medalist** after securing first position throughout my BS studies.
-
-My interests include industrial robotics, intelligent robotic manipulation, computer vision, deep reinforcement learning, embedded systems, and AI-driven automation. I enjoy developing practical systems that combine perception, control, electronics, and software.
-
+```yaml
+name   :  Engr. Imran Nazir
+role   :  Student
+now    :  Master Student 
+Enrol  :  Xidian University China   
+focus  :  Industrial Robot, UR5, KUKA, Computer Vision & DRL
+BS     :  Intelligent Systems and Robotics | IUB | **3.40 / 4.00** |
+```
 
 ## 🎓 Education & Research Profile
 
 | Category | Details |
 |:---|:---|
-| 🎓 **Education** | Master's Student in Control Science and Engineering at Xidian University |
+| 🎓 **Education** | Master's Student in Robotics Engineering at Xidian University |
 | 🥇 **Achievement** | Gold Medalist — BS Intelligent Systems and Robotics |
 | 🤖 **Research Direction** | Computer-Vision-Assisted, DRL-Based Peg-in-Hole Robotic Manipulation |
 | 🦾 **Robot Platform** | Universal Robots (UR5) |
@@ -124,15 +126,25 @@ I am currently current working direction focuses on developing an intelligent ro
 
 ## 📈 GitHub Statistics
 
-<div align="center">
+<div>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=021Engr-imran&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=021Engr-imran&layout=compact&hide_border=true" alt="Top languages" />
+ ## 📈 GitHub at a glance
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=engrusman00109&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f7b5&icon_color=00f7b5&text_color=c9d1d9" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=engrusman00109&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f7b5&text_color=c9d1d9&langs_count=8" />
+
+<br/>
   <br />
   <img src="https://streak-stats.demolab.com?user=021Engr-imran&hide_border=true" alt="GitHub contribution streak" />
 </div>
 <p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://realm.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/bestofjs/bestofjs-webui/8665e8c267a0215f3159df28b33c365198101df5/public/logos/realm.svg" alt="realm" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+
 <h3 align="left">Support:</h3>
 <p><a href="https://www.buymeacoffee.com/021Engr-imran"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="021Engr-imran" /></a></p><br><br>
+
 ## 📫 Connect With Me
 
 - **Email:** [021engr.imran@gmail.com](mailto:021engr.imran@gmail.com)
