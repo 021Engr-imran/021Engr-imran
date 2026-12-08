@@ -1,122 +1,140 @@
 ![banner](https://github.com/021Engr-imran/021Engr-imran/blob/main/Baner.png)
 
-# 👋 Hi, I'm Engr. Imran Nazir
+<div align="center">
 
-I'm a Robotics Engineer and Master's student in **Control Science and Engineering** at **Xidian University, China**. My interests lie at the intersection of robotics, computer vision, artificial intelligence, and intelligent embedded systems.
+<!-- Keep your existing banner image at this path in your profile repository. -->
+<img src="assets/profile-banner.png" alt="Engr. Imran Nazir — Robotics Engineer" width="100%" />
 
-```yaml
-name:       Engr. Imran Nazir
-role:       Robotics Engineer · Master's Student
-education:  Control Science and Engineering, Xidian University
-research:   Computer Vision · Deep Reinforcement Learning · Industrial Robotics
-focus:      Vision-guided peg-in-hole manipulation with a UR5 robot in simulation
-reach_me:   021engr.imran@gmail.com
-```
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=900&color=39FF14&center=true&vCenter=true&width=800&lines=Engr.+Imran+Nazir;Robotics+Engineer;Researcher+%7C+Embedded+Systems+%26+AI+Developer" alt="Typing introduction" />
+</a>
 
-[LinkedIn](https://www.linkedin.com/in/engr-imran-nazir-0a36a03a/) · [GitHub](https://github.com/021Engr-imran/) · [Email](mailto:021engr.imran@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/engr-imran-nazir-0a36a03a4/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:021engr.imran@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/021Engr-imran"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
----
+</div>
 
-## 📊 At a glance
+## 👨‍💻 About Me
 
-| 🎓 Education | 🏅 Achievement | 🔬 Research focus | 💻 Project portfolio |
-|---|---|---|---|
-| Master's student, Xidian University | BS Gold Medalist (2026) | Vision-based robotic manipulation | Robotics · Embedded systems · AI |
+I am **Engr. Imran Nazir**, a Robotics Engineer and Master's student in **Control Science and Engineering** at **Xidian University, China**, under the **School of Mechano-Electronic Engineering**.
 
----
+I completed my Bachelor's degree in **Intelligent Systems and Robotics** from **The Islamia University of Bahawalpur, Pakistan**, graduating as a **Gold Medalist** after securing first position throughout my BS studies.
 
-## 🧪 Featured projects
+My interests include industrial robotics, intelligent robotic manipulation, computer vision, deep reinforcement learning, embedded systems, and AI-driven automation. I enjoy developing practical systems that combine perception, control, electronics, and software.
 
-A selection of projects across robotics, embedded systems, and intelligent automation.
+- 🎓 Master's student in Control Science and Engineering at Xidian University
+- 🥇 BS Gold Medalist — first position throughout the bachelor's programme
+- 🤖 Research direction: computer-vision-assisted, DRL-based peg-in-hole robotic manipulation
+- 🦾 Planned robot platform: Universal Robots UR5
+- 🧪 Current experimental stage: simulation-based research
+- 🌱 Currently strengthening my skills in computer vision, OpenCV, and deep reinforcement learning
 
-| Project | What it does |
+## 🔬 Current Research
+
+**Computer Vision and Deep Reinforcement Learning for Peg-in-Hole Robotic Manipulation**
+
+My current research direction focuses on developing an intelligent robotic manipulation approach for peg-in-hole tasks by combining computer vision and deep reinforcement learning. The planned platform is a **UR5 robotic arm**. Initial experiments are being conducted in simulation before moving toward physical-robot validation.
+
+**Research interests**
+- Industrial and robotic manipulation
+- Peg-in-hole assembly and precision insertion
+- Computer vision and visual perception
+- Image processing and object/pose estimation
+- Deep reinforcement learning for robot control
+- Robot simulation and sim-to-real considerations
+- Embedded systems and intelligent automation
+
+## 🧰 Technical Skills
+
+| Area | Technologies and skills |
 |---|---|
-| **Intelligent Vision-Based Robotic Manipulator** | Uses computer vision to support object perception and robotic manipulation |
-| **Smart School Bell Scheduling System** | Automates school bell schedules using a programmable control system |
-| **Bluetooth-Controlled Solar Panel Cleaning Robot** | A mobile robot prototype for remotely controlled solar-panel cleaning |
-| **ESP32-Based Smart Home Automation** | Implements connected home monitoring and control |
-| **RFID-Based Smart Security System** | Uses RFID-based access identification and control |
-| **Bluetooth-Controlled Smart Car** | A remotely controlled mobile robot platform |
-| **Digital Clock Using AT89C51** | Implements a digital clock using an 8051-family microcontroller |
-| **Arduino-Based Object Detection Radar** | Demonstrates object detection and distance-based scanning using Arduino |
+| Programming | Python, C++, C |
+| Computer Vision & AI | OpenCV, Image Processing, Computer Vision, Machine Learning, Deep Reinforcement Learning |
+| Robotics | Industrial Robotics, Robotic Manipulation, Robot Control |
+| Embedded Systems | Arduino, ESP32, Raspberry Pi Programming, 8051 Microcontrollers |
+| Development Tools | Git, GitHub |
+| Web | WordPress Development |
+| Hardware Description | HDL |
 
----
+## 🚀 Projects
 
-## 🔬 Research interests
+| # | Project | Brief description |
+|---:|---|---|
+| 1 | **Intelligent Vision-Based Robotic Manipulator** | A vision-guided robotic manipulation project integrating computer vision with a robotic platform |
+| 2 | **Smart School Bell Scheduling System** | An automated system for managing school bell schedules |
+| 3 | **Bluetooth-Controlled Solar Panel Cleaning Robot** | A mobile robot prototype for remotely controlled solar-panel cleaning |
+| 4 | **ESP32-Based Smart Home Automation** | An embedded IoT project for smart-home monitoring and control |
+| 5 | **RFID-Based Smart Security System** | An access-control and security project using RFID identification |
+| 6 | **Bluetooth-Controlled Smart Car** | A mobile robotic vehicle controlled through Bluetooth |
+| 7 | **Digital Clock Using AT89C51** | A digital clock implementation using an 8051-family microcontroller |
+| 8 | **Arduino-Based Object Detection Radar** | An Arduino-based scanning project for detecting nearby objects |
 
-- **Robotic Manipulation:** Industrial robotics, dexterous manipulation, and peg-in-hole tasks
-- **Computer Vision:** Image processing, object perception, visual feedback, and pose estimation
-- **Deep Reinforcement Learning:** Learning-based robotic control and manipulation policies
-- **Robot Simulation:** Developing and evaluating manipulation methods in simulation before real-robot experiments
-- **Embedded Systems:** Arduino, ESP32, Raspberry Pi, and microcontroller-based automation
+## 📚 Publications
 
-### Current research direction
+| # | Publication | Journal / Conference | Date |
+|---:|---|---|---|
+| 1 | **The Eyes of Tomorrow: How AI-Powered Computer Vision Will Revolutionize Manufacturing and Robotics** | *Spectrum of Engineering Science* | 30 September 2025 |
+| 2 | **Evaluating the Application of Machine Learning Algorithms in Predicting Disease Outcomes and Enhancing Diagnostic Accuracy in Healthcare Systems** | *Insights – Journal of Life and Social Sciences* | 12 September 2025 |
+| 3 | **Leveraging Artificial Intelligence for Enhanced Mathematics Instruction Among College Students** | *Policy Journal of Social Science Review* | 4 September 2025 |
+| 4 | **Assessment of Drinking Water Quality and Its Impact on Public Health in Skardu, Gilgit Baltistan, Pakistan** | *Frontier in Medical & Health Research* | 30 August 2025 |
+| 5 | **Intelligent Face Detection Attendance System With Real-Time Mobile Data Visualization** | *International Conference on AI Cybersecurity and Next-Gen Computing (IEEE conference paper)* | 15 June 2025 |
 
-My current research direction focuses on **computer-vision-assisted, deep-reinforcement-learning-based peg-in-hole robotic manipulation**. The planned platform is a **UR5 robot**, with the initial experiments being conducted in simulation.
+> Publication titles, venues, and dates are included from details previously shared in our conversations. DOI and publisher URLs have not been added because verified links were not available in the information at hand.
 
----
+## 📜 Certifications
 
-## 🎓 Education
+| # | Certification | Issuing organization | Date |
+|---:|---|---|---|
+| 1 | Introduction to Machine Learning with Python | Arizona State University | March 2025 |
+| 2 | Robotics Mobility | University of Pennsylvania | March 2025 |
+| 3 | Generative AI: Prompt Engineering Basics | IBM | February 2025 |
+| 4 | Python for Data Science, AI & Development | IBM | February 2025 |
+| 5 | Supervised Machine Learning: Regression and Classification | Stanford University | February 2025 |
+| 6 | WordPress Developer | DigiSkills.pk | October 2024 |
+| 7 | Professional Awareness Certificate | IEEE | March 2023 |
+| 8 | English Language Course | Sir Sultan English Language Center | June 2022 |
 
-| Degree | Institution | Field |
-|---|---|---|
-| Master's (in progress) | Xidian University, China | Control Science and Engineering |
-| Bachelor's | The Islamia University of Bahawalpur, Pakistan | Intelligent Systems and Robotics |
+## 🏆 Awards & Achievements
 
-**Achievement:** Gold Medalist (2026) — awarded for outstanding academic performance during my Bachelor's degree.
+- **Gold Medalist (2026):** First position throughout the BS programme in Intelligent Systems and Robotics.
+- **Prime Minister's Youth Laptop Scheme (2025–26):** Selected for the scheme; February 2026.
+- **Best Football Player:** Baltistan Student Council, The Islamia University of Bahawalpur; March 2023.
+- **Certificate of Achievement:** Baltistan Student Council; February 2023, for contribution to admission and student-management support.
 
----
+## 🤝 Leadership & Activities
 
-## 📚 Publications & academic work
-
-My academic writing and research interests include robotics, computer vision, artificial intelligence, machine learning, and applied engineering.
-
-For an accurate publication list, please add each paper's verified title, publication venue, year, and DOI or publisher link here. I have left this section intentionally unfilled rather than include unverified bibliographic details.
-
-| Publication | Venue | Link |
-|---|---|---|
-| Add verified publication details | Journal / Conference | DOI or publisher URL |
-
----
-
-## 🏅 Recognition & credentials
-
-- **Gold Medalist (2026)** — Bachelor's degree academic achievement
-- **Prime Minister's Youth Laptop Scheme (2025–26)**
-- **Best Football Player** — Baltistan Student Council, IUB
-- **Certificate of Achievement** — Baltistan Student Council, IUB
-
----
-
-## 🛠 Tech stack
-
-**Programming:** Python · C++ · C
-
-**Computer Vision & AI:** OpenCV · Image Processing · Machine Learning · Deep Reinforcement Learning
-
-**Robotics & Embedded Systems:** Industrial Robotics · Arduino · ESP32 · Raspberry Pi · 8051 Microcontrollers
-
-**Tools:** Git · GitHub · MATLAB (add if applicable)
-
----
+- **President, Baltistan Student Council — The Islamia University of Bahawalpur** | October 2025 – June 2026
+- **Student Council Member / Volunteer — Baltistan Student Council** | Contributed to student support and council activities.
 
 ## 🌐 Languages
 
-- Balti — Native
-- Urdu — Native
-- English — Upper-intermediate
-- Chinese — Beginner
+| Language | Proficiency |
+|---|---|
+| Balti | Native |
+| Urdu | Native |
+| English | proficient |
+| Chinese | Beginner |
 
----
+## 📈 GitHub Statistics
 
-## 🤝 Let's connect
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=021Engr-imran&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=021Engr-imran&layout=compact&hide_border=true" alt="Top languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=021Engr-imran&hide_border=true" alt="GitHub contribution streak" />
+</div>
 
-I'm interested in research collaboration, robotics projects, and opportunities related to computer vision, intelligent manipulation, and AI-driven robotics.
+## 📫 Connect With Me
 
 - **Email:** [021engr.imran@gmail.com](mailto:021engr.imran@gmail.com)
-- **LinkedIn:** [Engr. Imran Nazir](https://www.linkedin.com/in/engr-imran-nazir-0a36a03a/)
-- **GitHub:** [021Engr-imran](https://github.com/021Engr-imran/)
+- **LinkedIn:** [linkedin.com/in/engr-imran-nazir-0a36a03a4](https://www.linkedin.com/in/engr-imran-nazir-0a36a03a4/)
+- **GitHub:** [github.com/021Engr-imran](https://github.com/021Engr-imran)
 
 ---
 
-*“Building intelligent robotic systems through perception, learning, and control.”*
+<div align="center">
+  <i>“Building intelligent robotic systems through perception, learning, and control.”</i>
+</div>
