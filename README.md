@@ -1,4 +1,4 @@
-![banner](https://github.com/021Engr-imran/021Engr-imran/blob/main/banner.png)
+![banner](https://github.com/021Engr-imran/021Engr-imran/blob/main/baner.png)
 
 <h1 align="center">Hi 👋, I'm Engr Imran Nazir</h1>
 <h3 align="center">A passionate Robotics Engineer form Pakistan</h3>
