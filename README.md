@@ -1,5 +1,3 @@
-![banner](https://github.com/021Engr-imran/021Engr-imran/blob/main/Baner.png)
-
 <div align="center">
 
 <!-- Keep your existing banner image at this path in your profile repository. -->
