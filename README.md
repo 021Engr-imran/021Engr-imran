@@ -7,15 +7,15 @@
 
 <p align="left"> <a href="https://twitter.com/engr_imran9" target="blank"><img src="https://img.shields.io/twitter/follow/engr_imran9?logo=twitter&style=for-the-badge" alt="engr_imran9" /></a> </p>
 
-- 🔭 I’m currently working on **Arduiuno, 8051 and ESp**
+- 🔭 I’m currently working on **Arduiuno, 8051 and ESp32 and Indsutrial Robots KUKA & UR5**
 
-- 🌱 I’m currently learning **HDL and ML engineering**
+- 🌱 I’m currently learning **Computer Vision and DRL**
 
-- 👯 I’m looking to collaborate on **8051, esp and Arduino**
+- 👯 I’m looking to collaborate on **8051, esp32, HDL, ML and Arduino**
 
 - 👨‍💻 All of my projects are available at [https://github.com/021Engr-imran](https://github.com/021Engr-imran)
 
-- 💬 Ask me about **Arduino, esp 8051 and HDL**
+- 💬 Ask me about **Arduino, Esp32, 8051uc, HDL, ML, Image Processing and DRL**
 
 - 📫 How to reach me **021engr.imran@gmail.com**
 
