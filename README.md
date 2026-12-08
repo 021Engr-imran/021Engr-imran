@@ -17,7 +17,7 @@
 
 ## 👨‍💻 About Me
 
-I am **Engr. Imran Nazir**, a Robotics Engineer and Master's student in **Control Science and Engineering** at **Xidian University, China**, under the **School of Mechano-Electronic Engineering**.
+I am **Engr. Imran Nazir**, a Robotics Engineer and Master's student in **Robotics Engineering** at **Xidian University, China**, under the **School of Mechano-Electronic Engineering**.
 
 I completed my Bachelor's degree in **Intelligent Systems and Robotics** from **The Islamia University of Bahawalpur, Pakistan**, graduating as a **Gold Medalist** after securing first position throughout my BS studies.
 
