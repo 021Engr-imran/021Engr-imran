@@ -24,23 +24,24 @@ I am **Engr. Imran Nazir**, a Robotics Engineer and Master's student in **Contro
 I completed my Bachelor's degree in **Intelligent Systems and Robotics** from **The Islamia University of Bahawalpur, Pakistan**, graduating as a **Gold Medalist** after securing first position throughout my BS studies.
 
 My interests include industrial robotics, intelligent robotic manipulation, computer vision, deep reinforcement learning, embedded systems, and AI-driven automation. I enjoy developing practical systems that combine perception, control, electronics, and software.
-| # | Institution | Location | Date |
-|---:|---|---|---|---|
-| 1| Master | Xidian University | China | 2026-to date|
-|2| BS Intelligent Systems & Robotics| IUB | Bahawalpur | 2022-26|
 
-- 🎓 Master's student in Control Science and Engineering at Xidian University
-- 🥇 BS Gold Medalist — first position throughout the bachelor's programme
-- 🤖 Research direction: computer-vision-assisted, DRL-based peg-in-hole robotic manipulation
-- 🦾 Planned robot platform: Universal Robots UR5
-- 🧪 Current experimental stage: simulation-based research
-- 🌱 Currently strengthening my skills in computer vision, OpenCV, and deep reinforcement learning
+
+## 🎓 Education & Research Profile
+
+| Category | Details |
+|:---|:---|
+| 🎓 **Education** | Master's Student in Control Science and Engineering at Xidian University |
+| 🥇 **Achievement** | Gold Medalist — BS Intelligent Systems and Robotics |
+| 🤖 **Research Direction** | Computer-Vision-Assisted, DRL-Based Peg-in-Hole Robotic Manipulation |
+| 🦾 **Robot Platform** | Universal Robots (UR5) |
+| 🧪 **Experimental Stage** | Simulation-Based Research |
+| 🌱 **Currently Learning** | Computer Vision, Industrial Robot and Deep Reinforcement Learning |
 
 ## 🔬 Current Research
 
-**Computer Vision and Deep Reinforcement Learning for Peg-in-Hole Robotic Manipulation**
+**Working on UR5 and KUKA Robot for industrial Development**
 
-My current research direction focuses on developing an intelligent robotic manipulation approach for peg-in-hole tasks by combining computer vision and deep reinforcement learning. The planned platform is a **UR5 robotic arm**. Initial experiments are being conducted in simulation before moving toward physical-robot validation.
+My currently current working direction focuses on developing an intelligent robotic manipulation by combining computer vision and DRL. The planned platform is a **UR5 robotic arm**.
 
 **Research interests**
 - Industrial and robotic manipulation
@@ -61,7 +62,7 @@ My current research direction focuses on developing an intelligent robotic manip
 | Embedded Systems | Arduino, ESP32, Raspberry Pi Programming, 8051 Microcontrollers |
 | Development Tools | Git, GitHub |
 | Web | WordPress Development |
-| Hardware Description | HDL |
+| Hardware | HDL, ESP32, Arduino, AT89C51 UC, UR5, KUKA |
 
 ## 🚀 Projects
 
@@ -110,9 +111,10 @@ My current research direction focuses on developing an intelligent robotic manip
 
 ## 🤝 Leadership & Activities
 
-- **President, Baltistan Student Council — The Islamia University of Bahawalpur** | October 2025 – June 2026
+- **Chairman, Baltistan Student Council — The Islamia University of Bahawalpur** | October 2025 – June 2026
 - **Student Council Member / Volunteer — Baltistan Student Council** | Contributed to student support and council activities.
-
+**Hockey Player, Alpha Sports Club — Skarur** | 2017 – 2022
+  
 ## 🌐 Languages
 
 | Language | Proficiency |
