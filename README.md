@@ -18,12 +18,12 @@
 ## 👨‍💻 About Me
 
 ```yaml
-name   :  Engr. Imran Nazir
-role   :  Student
-now    :  Master Student 
+Name   :  Engr. Imran Nazir
+Role   :  Student
+Now    :  Master Student 
 Enrol  :  Xidian University China   
-focus  :  Industrial Robot, UR5, KUKA, Computer Vision & DRL
-BS     :  Intelligent Systems and Robotics | IUB | **3.40 / 4.00** |
+Focus  :  Industrial Robot, UR5, KUKA, Computer Vision & DRL
+BS     :  Intelligent Systems and Robotics | IUB | 3.40 / 4.00 |
 ```
 
 ## 🎓 Education & Research Profile
@@ -129,12 +129,14 @@ I am currently current working direction focuses on developing an intelligent ro
 <div>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=021Engr-imran&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=021Engr-imran&layout=compact&hide_border=true" alt="Top languages" />
- ## 📈 GitHub at a glance
+## 📈 GitHub at a glance
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=engrusman00109&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f7b5&icon_color=00f7b5&text_color=c9d1d9" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=engrusman00109&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f7b5&text_color=c9d1d9&langs_count=8" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=021Engr-imran&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f7b5&icon_color=00f7b5&text_color=c9d1d9" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=021Engr-imran&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f7b5&text_color=c9d1d9&langs_count=8" />
+
+<br/>
 
 <br/>
   <br />
