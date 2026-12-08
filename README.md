@@ -5,7 +5,7 @@
 </h1>
 
 <p align="center">
-  <img src="assets/profile-banner.png" alt="Hi 👋, I'm Engr Imran Nazir - Robotics Engineer" width="100%" />
+  <img src="assets/profile-banner.png" alt="Engr Imran Nazir - Robotics Engineer" width="100%" />
 </p>
 
 <p align="center">
