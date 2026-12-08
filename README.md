@@ -3,7 +3,7 @@
 <div align="center">
 
 <!-- Keep your existing banner image at this path in your profile repository. -->
-<img src="assets/profile-banner.png" alt="Engr. Imran Nazir — Robotics Engineer" width="100%" />
+<img src="banner.png" alt="Engr. Imran Nazir — Robotics Engineer" width="100%" />
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=900&color=39FF14&center=true&vCenter=true&width=800&lines=Engr.+Imran+Nazir;Robotics+Engineer;Researcher+%7C+Embedded+Systems+%26+AI+Developer" alt="Typing introduction" />
@@ -24,6 +24,10 @@ I am **Engr. Imran Nazir**, a Robotics Engineer and Master's student in **Contro
 I completed my Bachelor's degree in **Intelligent Systems and Robotics** from **The Islamia University of Bahawalpur, Pakistan**, graduating as a **Gold Medalist** after securing first position throughout my BS studies.
 
 My interests include industrial robotics, intelligent robotic manipulation, computer vision, deep reinforcement learning, embedded systems, and AI-driven automation. I enjoy developing practical systems that combine perception, control, electronics, and software.
+| # | Institution | Location | Date |
+|---:|---|---|---|---|
+| 1| Master | Xidian University | China | 2026-to date|
+|2| BS Intelligent Systems & Robotics| IUB | Bahawalpur | 2022-26|
 
 - 🎓 Master's student in Control Science and Engineering at Xidian University
 - 🥇 BS Gold Medalist — first position throughout the bachelor's programme
