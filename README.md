@@ -3,7 +3,7 @@
 <div align="center">
 
 <!-- Keep your existing banner image at this path in your profile repository. -->
-<img src="banner.png" alt="Engr. Imran Nazir — Robotics Engineer" width="100%" />
+<img src="Baner.png" alt="Engr. Imran Nazir — Robotics Engineer" width="100%" />
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=900&color=39FF14&center=true&vCenter=true&width=800&lines=Engr.+Imran+Nazir;Robotics+Engineer;Researcher+%7C+Embedded+Systems+%26+AI+Developer" alt="Typing introduction" />
@@ -87,7 +87,6 @@ I am currently current working direction focuses on developing an intelligent ro
 | 4 | **Assessment of Drinking Water Quality and Its Impact on Public Health in Skardu, Gilgit Baltistan, Pakistan** | *Frontier in Medical & Health Research* | 30 August 2025 |
 | 5 | **Intelligent Face Detection Attendance System With Real-Time Mobile Data Visualization** | *International Conference on AI Cybersecurity and Next-Gen Computing (IEEE conference paper)* | 15 June 2025 |
 
-> Publication titles, venues, and dates are included from details previously shared in our conversations. DOI and publisher URLs have not been added because verified links were not available in the information at hand.
 
 ## 📜 Certifications
 
@@ -113,7 +112,7 @@ I am currently current working direction focuses on developing an intelligent ro
 
 - **Chairman, Baltistan Student Council — The Islamia University of Bahawalpur** | October 2025 – June 2026
 - **Student Council Member / Volunteer — Baltistan Student Council** | Contributed to student support and council activities.
-**Hockey Player, Alpha Sports Club — Skarur** | 2017 – 2022
+-**Hockey Player, Alpha Sports Club — Skarur** | 2017 – 2022
   
 ## 🌐 Languages
 
