@@ -41,7 +41,7 @@ My interests include industrial robotics, intelligent robotic manipulation, comp
 
 **Working on UR5 and KUKA Robot for industrial Development**
 
-My currently current working direction focuses on developing an intelligent robotic manipulation by combining computer vision and DRL. The planned platform is a **UR5 robotic arm**.
+I am currently current working direction focuses on developing an intelligent robotic manipulation by combining computer vision and DRL. The planned platform is a **UR5 robotic arm**.
 
 **Research interests**
 - Industrial and robotic manipulation
