@@ -90,7 +90,7 @@ I am currently  working  on computer vision and DRL for Motion Planning of Indus
 
 ## 🎤 Conferences Attended
 
-| Sr. No. | Conference Name | Location | Date |
+| # | Conference Name | Location | Date |
 |:---:|---|---|:---:|
 | 1 | *International Conference on AI Cybersecurity and Next-Gen Computing (IEEE conference paper)* | Bahawalpur, Pakiistan | 2-3 June, 2025 |
 | 2 | *2026 CIE International Conference on Rada* | Xidian University, China | 17 October 2026 |
