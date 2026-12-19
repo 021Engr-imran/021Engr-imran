@@ -76,6 +76,7 @@ I am currently  working  on computer vision and DRL for Motion Planning of Indus
 | 6 | **Bluetooth-Controlled Smart Car** | A mobile robotic vehicle controlled through Bluetooth |
 | 7 | **Digital Clock Using AT89C51** | A digital clock implementation using an 8051-family microcontroller |
 | 8 | **Arduino-Based Object Detection Radar** | An Arduino-based scanning project for detecting nearby objects |
+| 9 | **Digital Timer Socket Using AT89C51** | A digital Timer Socket implementation using an 8051 uc  microcontroller |
 
 ## 📚 Publications
 
