@@ -60,7 +60,7 @@ I am currently  working  on computer vision and DRL for Motion Planning of Indus
 | Computer Vision & AI | OpenCV, Image Processing, Computer Vision, Machine Learning, Deep Reinforcement Learning |
 | Robotics | Industrial Robotics, Robotic Manipulation, Robot Control |
 | Embedded Systems | Arduino, ESP32, Raspberry Pi Programming, 8051 Microcontrollers |
-| Development IDE | Arduino IDE, VS Code, Microsoft Visual Studio, Anaconda, Jupyter |
+| Development IDE | Arduino IDE, VS Code, Microsoft Visual Studio, Anaconda, Jupyter, Keil for AT89C81uc |
 | Web | WordPress Development, HTML & CSS |
 | Hardware | HDL, ESP32, Arduino, AT89C51 UC, UR5, KUKA |
 
