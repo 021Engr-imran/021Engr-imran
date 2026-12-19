@@ -19,9 +19,9 @@
 
 ```yaml
 Name   :  Engr. Imran Nazir
-Role   :  Student
-Now    :  Master Student 
-Enrol  :  Xidian University China   
+Role   :  Graduate Researcher 
+Now    :  Master Student (Robotics Engineering)
+Enrol  :  Xidian University, China   
 Focus  :  Industrial Robot, UR5, KUKA, Computer Vision & DRL
 BS     :  Intelligent Systems and Robotics | IUB | 3.74 / 4.00 |
 ```
