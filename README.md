@@ -92,7 +92,7 @@ I am currently  working  on computer vision and DRL for Motion Planning of Indus
 
 | # | Conference Name | Location | Date |
 |:---:|---|---|:---:|
-| 1 | *International Conference on AI Cybersecurity and Next-Gen Computing (IEEE conference paper)* | Bahawalpur, Pakiistan | 2-3 June, 2025 |
+| 1 | *International Conference on AI Cybersecurity and Next-Gen Computing (IEEE ICACNC-2025)* | Bahawalpur, Pakiistan | 2-3 June, 2025 |
 | 2 | *2026 CIE International Conference on Rada* | Xidian University, China | 17 October 2026 |
 | 3 | *International Workshop on Optoelectronic perception (IWOP 2026)* | Xi’an, China |25-28 Octuber, 2026 |
 
